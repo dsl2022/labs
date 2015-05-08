@@ -17,3 +17,5 @@ footnotes.md
 */*.tbi
 */.DS_Store
 */.Rhistory
+config.bat
+node_modules
